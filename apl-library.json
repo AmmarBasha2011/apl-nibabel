@@ -1,0 +1,18 @@
+{
+  "name": "nibabel",
+  "version": "1.0.0",
+  "title": "مكتبة nibabel للغة APL",
+  "description": "صور الدماغ. كلمات عربية للغة APL تلف حزمة nibabel.",
+  "entry": "nibabel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nibabel"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nibabel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nibabel"
+}
